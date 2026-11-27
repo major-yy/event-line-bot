@@ -4409,6 +4409,186 @@
       "start_date_iso": "2026-08-18",
       "end_date_iso": "2026-11-23",
       "url": "https://www.hakone-garasunomori.jp/garden/crystal/susuki/"
+    },
+    {
+      "id": "2fc2d9d8c05fcf77",
+      "sent_at": "2026-11-27T04:39:20.612538+00:00",
+      "name": "北の丸大妖怪展 遊ぶ もののけ ―妖怪と幻獣の江戸時代―",
+      "prefecture": "東京",
+      "start_date_iso": "2026-10-16",
+      "end_date_iso": "2026-12-06",
+      "url": "https://www.archives.go.jp/exhibition/"
+    },
+    {
+      "id": "9b1664051a7a522c",
+      "sent_at": "2026-11-27T04:39:20.612538+00:00",
+      "name": "ゴジラ襲来－お台場合同作戦",
+      "prefecture": "東京",
+      "start_date_iso": "2026-10-23",
+      "end_date_iso": "2026-11-30",
+      "url": "https://www.odaiba-decks.com/event/detail/114"
+    },
+    {
+      "id": "699ad60c0b3583fa",
+      "sent_at": "2026-11-27T04:39:20.612538+00:00",
+      "name": "レーヴ・デ・リュミエール Van Gogh ゴッホの傑作たち",
+      "prefecture": "東京",
+      "start_date_iso": "2026-10-17",
+      "end_date_iso": "2026-12-31",
+      "url": "https://tdp.tv-asahi.co.jp/reve-lumieres/"
+    },
+    {
+      "id": "0830c9c6355c861f",
+      "sent_at": "2026-11-27T04:39:20.612538+00:00",
+      "name": "特別展 ムットーニワールド からくりシアターVI",
+      "prefecture": "東京",
+      "start_date_iso": "2026-11-14",
+      "end_date_iso": "2027-01-11",
+      "url": "https://www.yumebi.com"
+    },
+    {
+      "id": "e5eb47adf6332546",
+      "sent_at": "2026-11-27T04:39:20.612538+00:00",
+      "name": "隕石アート展 ～ 2026/11/29(日)",
+      "prefecture": "東京",
+      "start_date_iso": "2026-11-29",
+      "end_date_iso": "2026-11-29",
+      "url": "https://www.enjoytokyo.jp/event/2091274/"
+    },
+    {
+      "id": "7eb9b093e3e30fb1",
+      "sent_at": "2026-11-27T04:39:20.612538+00:00",
+      "name": "ティム・バートンのラビリンス",
+      "prefecture": "東京",
+      "start_date_iso": "2026-11-25",
+      "end_date_iso": "2027-02-21",
+      "url": "https://tokyo.timburtonexhibition.com/"
+    },
+    {
+      "id": "726d967331817d6c",
+      "sent_at": "2026-11-27T04:39:20.612538+00:00",
+      "name": "東京クリスマスマーケット2026 in 新豊洲【一時閉場】",
+      "prefecture": "東京",
+      "start_date_iso": "2026-11-20",
+      "end_date_iso": "2026-12-25",
+      "url": "https://tokyochristmas.net/shintoyosu/"
+    },
+    {
+      "id": "7c41492505e24b46",
+      "sent_at": "2026-11-27T04:39:20.612538+00:00",
+      "name": "東京タワークリスマスマーケット 2026",
+      "prefecture": "東京",
+      "start_date_iso": "2026-11-13",
+      "end_date_iso": "2026-12-25",
+      "url": "https://christmasmarket.jp/202611-tokyotower/"
+    },
+    {
+      "id": "e7ce532aff1a010b",
+      "sent_at": "2026-11-27T04:39:20.612538+00:00",
+      "name": "Sponsored by au PAY TOKYO Christmas Advent",
+      "prefecture": "東京",
+      "start_date_iso": "2026-11-06",
+      "end_date_iso": "2026-12-25",
+      "url": "https://christmas-advent.jp/tokyo-ueno/"
+    },
+    {
+      "id": "d80a9a27774db3ab",
+      "sent_at": "2026-11-27T04:39:20.612538+00:00",
+      "name": "調査型展示「地図にない国 パンジャ王国展」",
+      "prefecture": "東京",
+      "start_date_iso": "2026-10-09",
+      "end_date_iso": "2026-12-06",
+      "url": "https://parco.jp/page/panja/"
+    },
+    {
+      "id": "2136cedfaf7545ba",
+      "sent_at": "2026-11-27T04:39:20.612538+00:00",
+      "name": "PACIFICO YOKOHAMA LIGHTSCAPE（パシフィコヨコハマ ライトスケープ）",
+      "prefecture": "神奈川",
+      "start_date_iso": "2026-11-01",
+      "end_date_iso": "2027-04-30",
+      "url": "https://www.pacifico.co.jp/event/illumination"
+    },
+    {
+      "id": "774c1ea440b31f56",
+      "sent_at": "2026-11-27T04:39:20.612538+00:00",
+      "name": "ラ チッタデッラ ウィンターイルミネーション",
+      "prefecture": "神奈川",
+      "start_date_iso": "2026-11-12",
+      "end_date_iso": "2027-01-31",
+      "url": "https://lacittadella.co.jp/"
+    },
+    {
+      "id": "a47f35b0a6f44127",
+      "sent_at": "2026-11-27T04:39:20.612538+00:00",
+      "name": "東京クリスマスマーケット2026 in 芝公園（御成門駅前広場） 2026/12/04(金) ～ 12/25(金)",
+      "prefecture": "東京",
+      "start_date_iso": "2026-12-04",
+      "end_date_iso": "2026-12-04",
+      "url": "https://www.enjoytokyo.jp/event/2084045/"
+    },
+    {
+      "id": "8142965f96d57d7d",
+      "sent_at": "2026-11-27T04:39:20.612538+00:00",
+      "name": "黄葉・紅葉まつり＆秋の夜散歩2026 ～ 2026/11/29(日)",
+      "prefecture": "東京",
+      "start_date_iso": "2026-11-29",
+      "end_date_iso": "2026-11-29",
+      "url": "https://www.enjoytokyo.jp/event/703287/"
+    },
+    {
+      "id": "b7a73f927eba7a38",
+      "sent_at": "2026-11-27T04:39:20.612538+00:00",
+      "name": "没入型体験ゲーム『ウワサアリ』 2026/10/30(金) ～ 2027/03/31(水)",
+      "prefecture": "東京",
+      "start_date_iso": "2026-10-30",
+      "end_date_iso": "2027-03-31",
+      "url": "https://www.enjoytokyo.jp/event/2090194/"
+    },
+    {
+      "id": "a06068a201c9627b",
+      "sent_at": "2026-11-27T04:39:20.612538+00:00",
+      "name": "テラリウム展",
+      "prefecture": "東京",
+      "start_date_iso": "2026-11-03",
+      "end_date_iso": "2026-11-29",
+      "url": "https://www.yumenoshima.jp/botanicalhall/exhibition/archive/5630"
+    },
+    {
+      "id": "eb913625d31bdb4c",
+      "sent_at": "2026-11-27T04:39:20.612538+00:00",
+      "name": "目白庭園 秋の庭園ライトアップ TERASU2026",
+      "prefecture": "東京",
+      "start_date_iso": "2026-11-21",
+      "end_date_iso": "2026-12-06",
+      "url": "https://sites.google.com/mejirogarden.com/parkmanegement/%E7%B4%85%E8%91%89%E3%83%A9%E3%82%A4%E3%83%88%E3%82%A2%E3%83%83%E3%83%972026?authuser=0"
+    },
+    {
+      "id": "d341429755db8184",
+      "sent_at": "2026-11-27T04:39:20.612538+00:00",
+      "name": "六本木ヒルズ クリスマスマーケット2026",
+      "prefecture": "東京",
+      "start_date_iso": "2026-11-21",
+      "end_date_iso": "2026-12-25",
+      "url": "https://www.christmas.hills-site.com/"
+    },
+    {
+      "id": "a9d7b4dd1384c529",
+      "sent_at": "2026-11-27T04:39:20.612538+00:00",
+      "name": "謎の多い喫茶店 日本橋",
+      "prefecture": "東京",
+      "start_date_iso": "2026-11-09",
+      "end_date_iso": "2027-02-28",
+      "url": "https://www.keepallsmiles.com/nazokissa2627"
+    },
+    {
+      "id": "d59d7dcf645e36ec",
+      "sent_at": "2026-11-27T04:39:20.612538+00:00",
+      "name": "GINZA クリスマスマーケット 2026",
+      "prefecture": "東京",
+      "start_date_iso": "2026-11-11",
+      "end_date_iso": "2026-12-21",
+      "url": "https://www.mistore.jp/shopping/event/ginza_e/christmas_51"
     }
   ]
 }
